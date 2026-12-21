@@ -1,4 +1,3 @@
-"""Versi terminal: uji logika dulu di sini sebelum dibungkus Streamlit."""
 from logika import ZakatPenghasilan, tambah_infaq, total_infaq, rp
 
 
