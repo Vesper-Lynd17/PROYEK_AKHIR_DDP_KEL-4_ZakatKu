@@ -2,7 +2,8 @@
 
 Kalkulator zakat dan pencatat infaq untuk pengurus masjid dan jamaah. Proyek Akhir Dasar-Dasar Pemrograman, STT Terpadu Nurul Fikri.
 
-**Aplikasi:** https://proyekakhirddpkel-4zakatkus59h5pf2ehsukteog6xsbw.streamlit.app/
+**Aplikasi:** https://proyekakhirddpkel-4zakatku-s59h5pf2ehsukteog6xsbw.streamlit.app/
+
 
 ## Fitur
 
