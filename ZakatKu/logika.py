@@ -1,5 +1,3 @@
-"""Logika zakat dan infaq. Tanpa input() dan print(), jadi bisa dipakai konsol.py dan app.py."""
-
 NISAB = 7_640_144   # nisab zakat penghasilan per bulan (SK BAZNAS No. 15 Tahun 2026)
 KADAR = 0.025       # 2,5%
 
